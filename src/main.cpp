@@ -65,18 +65,18 @@ void loop() {
     }
   }
 
-  // // ---------------- Alarm Handling ----------------
-  // int ledAlm = digitalRead(LED_ALM_PIN);
-  // int diagAlm = digitalRead(DIAG_ALM_PIN);
-  // int pdAlm = digitalRead(PD_ALM_PIN);
+  // ---------------- Alarm Handling ----------------
+  int ledAlm = digitalRead(LED_ALM_PIN);
+  int diagAlm = digitalRead(DIAG_ALM_PIN);
+  int pdAlm = digitalRead(PD_ALM_PIN);
 
-  // if (ledAlm == LOW) {
-  //   Serial.println("LED_ALM Triggered");
-  // }
-  // if (diagAlm == LOW) {
-  //   Serial.println("DIAG_ALM Triggered");
-  // }
-  // if (pdAlm == LOW) {
-  //   Serial.println("PD_ALM Triggered");
-  // }
+  if (ledAlm == LOW) {
+    Serial.println("LED_ALM Triggered");
+  }
+  if (diagAlm == LOW) {
+    Serial.println("DIAG_ALM Triggered");
+  }
+  if (pdAlm == LOW) {
+    Serial.println("PD_ALM Triggered");
+  }
 }
